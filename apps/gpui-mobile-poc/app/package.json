@@ -22,6 +22,7 @@
   },
   "overrides": {
     "shell-quote": "^1.11.0",
-    "source-map-js": "^1.2.2"
+    "source-map-js": "^1.2.2",
+    "node-forge": "1.5.0"
   }
 }
